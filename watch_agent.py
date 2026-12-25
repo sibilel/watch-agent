@@ -45,7 +45,11 @@ W = [
 BAD = ["replica", "homage", "for parts", "parts only", "not working", "as is", "as-is",
        "aftermarket", "strap only", "band only", "bracelet only", "links only", "buckle",
        "clasp only", "empty box", "box only", "dial only", "bezel only", "movement only",
-       "case only", "crystal only", "repair", "fake", "custom", "mod "]
+       "case only", "crystal only", "repair", "fake", "custom", "mod ",
+       "watch part", " part ", " parts", "bead", "diamond bezel", "original bezel",
+       "bezel insert", "genuine cal", "rotor", "fits ", "fit for", "for rolex",
+       "compatible", "bracelet ref", "gasket", "crown only", "tube only",
+       "pusher", "spring bar", "sticker", "ad only", "poster", "book", "catalog"]
 
 
 def token():
