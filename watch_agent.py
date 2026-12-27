@@ -63,7 +63,7 @@ def search(tok, q, cap):
     hi = int(cap * BEST_OFFER_MARGIN)
     lo = int(cap * PRICE_FLOOR_RATIO)
     params = {"q": q, "limit": 100, "sort": "newlyListed",
-        "filter": f"price:[{lo}..{hi}],priceCurrency:CAD,buyingOptions:{{FIXED_PRICE|BEST_OFFER}}"}
+        "filter": f"price:[{lo}..{hi}],priceCurrency:CAD,buyingOptions:{{FIXED_PRICE|BEST_OFFER}},itemLocationCountry:CA"}
     r = requests.get("https://api.ebay.com/buy/browse/v1/item_summary/search", params=params,
         headers={"Authorization": f"Bearer {tok}", "X-EBAY-C-MARKETPLACE-ID": "EBAY_CA"}, timeout=30)
     r.raise_for_status()
